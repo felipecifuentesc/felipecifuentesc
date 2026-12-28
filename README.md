@@ -1,8 +1,10 @@
 # Hola, soy Felipe Cifuentes
 
-Me gusta resolver problemas concretos. Si algo se hace a mano todos los meses, busco cómo automatizarlo. De ahí salieron varias de estas herramientas; los juegos los hago por gusto.
+**Rediseño procesos de negocio y los automatizo con datos e IA.**
 
-Soy Ingeniero Civil Industrial y estoy estudiando Informática en la USACH.
+Si algo se hace a mano todos los meses, busco cómo simplificarlo. Tengo más de 7 años de experiencia en salud, manufactura y finanzas: he levantado procesos, implementado SAP y creado herramientas que hoy están en uso.
+
+Soy Ingeniero Civil Industrial de la USM y estoy estudiando Informática en la USACH.
 
 **[Ver mi portafolio, con demos para probar](https://felipecifuentesc.github.io/)**
 
