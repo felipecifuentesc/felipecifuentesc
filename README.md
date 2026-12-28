@@ -1,6 +1,10 @@
 # Hola, soy Felipe Cifuentes
 
-Estudio Ingeniería Informática en la Universidad de Santiago de Chile. Construyo herramientas que ahorran trabajo repetitivo, sitios para pequeñas empresas y, a veces, juegos.
+Me gusta resolver problemas concretos. Si algo se hace a mano todos los meses, busco cómo automatizarlo. De ahí salieron varias de estas herramientas; los juegos los hago por gusto.
+
+Soy Ingeniero Civil Industrial y estoy estudiando Informática en la USACH.
+
+**[Ver mi portafolio, con demos para probar](https://felipecifuentesc.github.io/)**
 
 ## Proyectos
 
@@ -24,10 +28,12 @@ Estudio Ingeniería Informática en la Universidad de Santiago de Chile. Constru
 - **[La Veta](https://github.com/felipecifuentesc/la-veta)**: juego isométrico de fantasía oscura para navegador, en desarrollo. [Jugar](https://felipecifuentesc.github.io/la-veta/).
 - **[SentinelaTI](https://github.com/felipecifuentesc/sentinelati-demo)**: monitoreo y mantención remota de computadores para equipos de TI. Nació como proyecto universitario en equipo y hoy lo desarrollo por mi cuenta. [Ver demo](https://felipecifuentesc.github.io/sentinelati-demo/). *Python, FastAPI y React.*
 - **[Ubicador de equipos](https://claude.ai/artifact/WdnqKPuScVPK4khREStK61)**: inventario de equipos por sucursal y red, con mapa y vista de cada tienda. Complementa a SentinelaTI. Demo con datos ficticios. *JavaScript y Google Apps Script.*
-- **[Radar de Licitaciones](https://github.com/felipecifuentesc/Radar-Licitaciones)**: lee las bases de licitaciones públicas y resume requisitos y plazos, citando la página de cada dato. Nació como proyecto universitario. *Python y modelos de lenguaje locales.*
+- **[Dashboard financiero](https://felipecifuentesc.github.io/demos/finanzas/)** y **[registro de egresos y honorarios](https://felipecifuentesc.github.io/demos/finanzas/registro.html)**: dos herramientas conectadas para registrar movimientos y ver el resultado por mes, área y centro de costo. Demos con datos ficticios. *Google Apps Script y D3.*
+- **[Radar de Licitaciones](https://github.com/felipecifuentesc/Radar-Licitaciones/tree/main)**: encuentra licitaciones públicas para una pyme, extrae requisitos y plazos de las bases y responde preguntas sobre ellas con RAG, citando la página. Nació como proyecto universitario. *Python, LangChain y modelos locales con Ollama.*
 
 ## Con qué trabajo
 
 - **Lenguajes:** Python, JavaScript, TypeScript, Java y C
 - **Web y datos:** React, FastAPI, SQL, Power BI
+- **Inteligencia artificial:** modelos de lenguaje (LLM), RAG, LangChain, Ollama y Claude Code
 - **Automatización:** Google Apps Script, Shopify
