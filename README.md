@@ -22,7 +22,7 @@ Estudio Ingeniería Informática en la Universidad de Santiago de Chile. Constru
 </table>
 
 - **[La Veta](https://github.com/gazpel/la-veta)**: juego isométrico de fantasía oscura para navegador, en desarrollo. [Jugar](https://gazpel.github.io/la-veta/).
-- **[SentinelaTI](https://github.com/gazpel/SentinelaTI)**: monitoreo y mantención remota de computadores para equipos de TI. Nació como proyecto universitario en equipo y hoy lo desarrollo por mi cuenta. *Python, FastAPI y React.*
+- **SentinelaTI**: monitoreo y mantención remota de computadores para equipos de TI. Nació como proyecto universitario en equipo y hoy lo desarrollo por mi cuenta. *Python, FastAPI y React.*
 - **[Ubicador de equipos](https://claude.ai/artifact/WdnqKPuScVPK4khREStK61)**: inventario de equipos por sucursal y red, con mapa y vista de cada tienda. Complementa a SentinelaTI. Demo con datos ficticios. *JavaScript y Google Apps Script.*
 - **[Radar de Licitaciones](https://github.com/gazpel/Radar-Licitaciones)**: lee las bases de licitaciones públicas y resume requisitos y plazos, citando la página de cada dato. Nació como proyecto universitario. *Python y modelos de lenguaje locales.*
 
